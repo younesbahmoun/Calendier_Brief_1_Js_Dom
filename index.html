@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Le Gourmet - Reservations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Le Gourmet - Systeme de Reservation</h1>
+    </header>
+
+    <div class="calendar">
+        <div class="day" data-date="lundi">
+            <div class="day-header">Lundi</div>
+        </div>
+        <div class="day" data-date="mardi">
+            <div class="day-header">Mardi</div>
+        </div>
+        <div class="day" data-date="mercredi">
+            <div class="day-header">Mercredi</div>
+        </div>
+        <div class="day" data-date="jeudi">
+            <div class="day-header">Jeudi</div>
+        </div>
+        <div class="day" data-date="vendredi">
+            <div class="day-header">Vendredi</div>
+        </div>
+    </div>
+
+    <div class="type-reservation">
+        <div class="type-reservation-item">
+            <div class="type-reservation-color" style="background-color: #2ecc71;"></div>
+            <span>Standard</span>
+        </div>
+        <div class="type-reservation-item">
+            <div class="type-reservation-color" style="background-color: #e74c3c;"></div>
+            <span>VIP</span>
+        </div>
+        <div class="type-reservation-item">
+            <div class="type-reservation-color" style="background-color: #9b59b6;"></div>
+            <span>Groupe</span>
+        </div>
+    </div>
+
+    <div class="form-container" id="reservation-form">
+        <div class="form-content">
+            <h2 id="form-title">Nouvelle Réservation</h2>
+            <form id="reservation-form-data">
+                <div class="form-group">
+                    <label for="client-name">Nom du client</label>
+                    <input type="text" id="client-name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="start-time">Heure de début</label>
+                    <input type="time" id="start-time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="end-time">Heure de fin</label>
+                    <input type="time" id="end-time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="people-count">Nombre de personnes</label>
+                    <input type="number" id="people-count" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-type">Type de réservation</label>
+                    <select id="reservation-type" required>
+                        <option value="standard">Standard</option>
+                        <option value="vip">VIP</option>
+                        <option value="groupe">Groupe</option>
+                    </select>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-btn">Annuler</button>
+                    <button type="button" class="btn btn-danger" id="delete-btn"
+                        style="display: none;">Supprimer</button>
+                    <button type="submit" class="btn btn-primary" id="save-btn">Enregistrer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
